@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"error":"#ba1a1a","on-secondary":"#ffffff","on-tertiary-fixed-variant":"#005137","inverse-surface":"#213145","surface-container-highest":"#d3e4fe","background":"#f8f9ff","on-tertiary-fixed":"#002114","on-tertiary-container":"#069669","tertiary-fixed-dim":"#68dba9","tertiary-container":"#002114","on-primary":"#ffffff","on-surface-variant":"#45464d","on-secondary-fixed-variant":"#444173","outline":"#76777d","on-primary-fixed":"#131b2e","inverse-primary":"#bec6e0","primary-container":"#131b2e","tertiary-fixed":"#85f8c4","tertiary":"#000000","surface-container-low":"#eff4ff","surface-tint":"#565e74","primary":"#000000","on-secondary-container":"#514f81","surface":"#f8f9ff","surface-dim":"#cbdbf5","on-background":"#0b1c30","inverse-on-surface":"#eaf1ff","on-primary-container":"#7c839b","on-error-container":"#93000a","primary-fixed-dim":"#bec6e0","error-container":"#ffdad6","on-primary-fixed-variant":"#3f465c","on-secondary-fixed":"#181445","outline-variant":"#c6c6cd","on-error":"#ffffff","secondary-container":"#c7c3fe","surface-bright":"#f8f9ff","primary-fixed":"#dae2fd","surface-container-high":"#dce9ff","surface-container-lowest":"#ffffff","secondary-fixed-dim":"#c4c1fb","secondary-fixed":"#e3dfff","on-tertiary":"#ffffff","surface-variant":"#d3e4fe","on-surface":"#0b1c30","surface-container":"#e5eeff","secondary":"#5b598c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","gutter-desktop":"1.5rem","margin":"1rem","space-xl":"2rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter":"1rem","space-md":"1rem","margin-desktop":"2rem"},"fontFamily":{"body-md":["Inter"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-sm":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"numeric-metric":["Inter"],"headline-md":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"numeric-table":["Inter"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"-0.005em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"numeric-metric":["30px",{"lineHeight":"36px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.025em","fontWeight":"700"}],"numeric-table":["13px",{"lineHeight":"18px","letterSpacing":"-0.01em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.15)]"><div class="flex flex-col"><div class="p-space-lg flex flex-col gap-space-xs bg-primary-container"><div class="flex items-center gap-space-sm"><img alt="BLUEMARQ Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAM4P0XcKvBXSVyyKmAba3olK1GSISCFpbcVbLgYIRTuSwRYQmUFC7PnmX81jQnZYE8I9D-0iaGtQpRKjCmKuh6h1SezHvU1UUTWy96aVt23LIwVlRKgJQBxCl-5h2bvc8N3VDetL-7Jgw568VB19cAt_aVRB0lr2-LZB5F7GQiye5lArJmO2_Ijn_nRiIfiXSLrQP__cp_ijIIGzsHDghhFjR5hwVAinAeXwpkHxKj"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-surface-container-lowest font-bold leading-none">BLUEMARQ</span><span class="font-label-sm text-label-sm text-on-primary-container uppercase tracking-wider font-semibold mt-1">Cost &amp; Pricing</span></div></div><div class="mt-space-sm px-space-sm py-0.5 rounded-lg bg-inverse-surface/80 inline-flex items-center"><span class="font-label-sm text-label-sm text-surface-dim font-medium tracking-tight">QS &amp; Cost Intelligence v4.2</span></div></div><nav class="flex flex-col gap-space-xs px-space-sm mt-space-sm" data-active-classes="bg-surface-container-highest text-on-surface font-semibold rounded-lg"><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="trang-chu" href="#"><span class="material-symbols-outlined text-[18px]">dashboard</span><span class="font-label-lg text-label-lg">Trang chủ</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="ngan-hang-gia" href="#"><span class="material-symbols-outlined text-[18px]">database</span><span class="font-label-lg text-label-lg">Ngân hàng Giá</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="phan-mem-du-toan" href="#"><span class="material-symbols-outlined text-[18px]">calculate</span><span class="font-label-lg text-label-lg">Phần mềm Dự toán</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="phan-tich-va-rui-ro" href="#"><span class="material-symbols-outlined text-[18px]">monitoring</span><span class="font-label-lg text-label-lg">Phân tích &amp; Rủi ro</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="trung-tam-dong-bo" href="#"><span class="material-symbols-outlined text-[18px]">sync_alt</span><span class="font-label-lg text-label-lg">Trung tâm Đồng bộ</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="quan-ly-va-cai-dat" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span class="font-label-lg text-label-lg">Quản lý &amp; Cài đặt</span></a></nav></div><div class="p-space-md bg-inverse-surface/40 mx-space-sm mb-space-md rounded-lg"><div class="flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-on-tertiary-container animate-pulse"></span><span class="font-label-sm text-label-sm text-surface-container-highest">Hệ thống DXG: Đã kết nối</span></div><span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">link</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest z-40 shadow-[0_1px_4px_rgba(15,23,42,0.06)] flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md"><span>BLUEMARQ</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-on-surface font-semibold">Dự án Hiện hành</span></div><div class="h-4 w-px bg-outline-variant/60"></div><div class="flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded-lg"><span class="material-symbols-outlined text-[16px] text-secondary">domain</span><span class="font-label-md text-label-md text-on-surface font-medium">Dự án: The Diamond Bay Suites - Giai đoạn 2</span><span class="material-symbols-outlined text-[14px] text-outline">arrow_drop_down</span></div></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs bg-on-surface text-surface-container-lowest hover:bg-inverse-surface px-space-md py-space-xs rounded-lg transition-colors font-label-lg text-label-lg" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>+ Tạo Dự toán Mới</span></button><div class="relative flex items-center justify-center"><button class="p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full ring-2 ring-surface-container-lowest"></span></div><div class="h-8 w-px bg-outline-variant/60"></div><div class="flex items-center gap-space-sm"><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg text-on-surface font-semibold leading-tight">Phạm Văn A</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium leading-tight">Trưởng phòng QS (Chief QS)</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJM3jxmj_OSjS8h3ju2Eze8196dmMnBMNULGJZtPgDmEOlL3ogKoGtF7LWz1ZPgYE4Ux_sND7Hs5h6BtyUomimPWqethGVfxGa40pE89SBx-gSk7HDu1MeN6vVYTin0zGFORmQS0B6jEQOgwoufV-VZ7qyXJv8mFWzBmmG6xsSOVqsAUzi89ZdhTAgix7D2pDwrgB_LNIDn5Xm0-vQxAQQSyVVbUwNU9_6Zv8_bhY"/></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full pb-28">
+<!-- Top Context Header & Stage Navigation -->
+<section class="px-gutter-desktop py-space-md bg-surface-container-lowest shadow-sm mb-space-md">
+<div class="flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="px-space-sm py-0.5 rounded-lg bg-surface-container text-on-surface font-label-sm uppercase tracking-wider">Mô-đun Dự toán QS</span>
+<span class="text-on-surface-variant font-label-sm tracking-tight">• Mã gói: <strong class="text-on-surface font-semibold">TDB-EST-2024-C2</strong></span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-secondary-container font-label-sm font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+            Biên độ sai số mục tiêu: ±5%
+          </span>
+</div>
+<div class="flex items-center gap-space-sm mt-0.5">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Khu phức hợp The Diamond Bay - Tháp A &amp; B</h1>
+<span class="px-space-sm py-0.5 bg-surface-container-low text-on-surface-variant font-label-md rounded-lg">(32 Tầng nổi, 3 Tầng hầm)</span>
+</div>
+</div>
+<!-- Action Tools & Shortcuts -->
+<div class="flex items-center gap-space-sm flex-wrap self-end xl:self-auto">
+<div class="flex items-center bg-surface-container-low rounded-lg p-0.5 shadow-sm">
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md bg-surface-container-lowest text-on-surface font-semibold shadow-sm transition-all flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Chế độ bóc tách</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">analytics</span>
+<span>So sánh định mức</span>
+</button>
+</div>
+<button class="flex items-center gap-1.5 px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors font-label-lg text-label-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span>Lịch sử v2.4</span>
+</button>
+</div>
+</div>
+<!-- Stepper Stage Ribbon -->
+<div class="mt-space-md pt-space-md bg-surface-container-low/50 rounded-xl p-space-md">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-sm">
+<!-- Stage 1 -->
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest/60 opacity-70">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-label-sm font-semibold text-on-surface-variant">1</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface leading-tight truncate">Khái toán Sơ khởi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Concept Stage (±15%)</span>
+</div>
+</div>
+<!-- Stage 2: Active -->
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-primary-container text-surface-container-lowest shadow-sm relative overflow-hidden">
+<div class="w-7 h-7 rounded-full bg-surface-container-lowest text-primary-container flex items-center justify-center font-label-sm font-bold">2</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-label-lg text-label-lg text-surface-container-lowest font-semibold leading-tight truncate">Khái toán Cơ sở</span>
+<span class="px-1.5 py-0.2 rounded-full bg-tertiary-fixed text-tertiary-container font-label-sm font-bold text-[10px]">Đang chọn</span>
+</div>
+<span class="font-label-sm text-label-sm text-surface-container-highest">Schematic Design (±5%)</span>
+</div>
+</div>
+<!-- Stage 3 -->
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-label-sm font-semibold text-on-surface-variant">3</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface leading-tight truncate">Khái toán Chi tiết</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Detailed Design (±3%)</span>
+</div>
+</div>
+<!-- Stage 4 -->
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-label-sm font-semibold text-on-surface-variant">4</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface leading-tight truncate">Dự toán Thi công</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">CD / Tender BoQ (±0.5%)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Two Column Bento Layout for Parameters -->
+<div class="px-gutter-desktop grid grid-cols-1 lg:grid-cols-12 gap-space-md mb-space-md">
+<!-- SECTION A: Project Parameters Input Card -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-space-md gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Section A: Thông số Đầu vào Dự án (Key Geometry)</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Quy chuẩn dữ liệu hình học và kết cấu nền móng cơ sở</p>
+</div>
+</div>
+<button class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-medium transition-colors shadow-sm self-start sm:self-auto" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">auto_fix_high</span>
+<span>Áp dụng thông số chuẩn mẫu</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-space-md mt-space-sm">
+<!-- GFA Input -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Tổng sàn GFA</label>
+<div class="flex items-center bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden">
+<input class="w-full px-space-sm py-2 font-numeric-table text-numeric-table text-on-surface font-semibold text-right focus:outline-none focus:bg-surface-container-low transition-colors" type="text" value="68.500"/>
+<span class="px-space-sm py-2 bg-surface-container font-label-sm text-label-sm text-on-surface-variant">m²</span>
+</div>
+<span class="font-label-sm text-[10px] text-on-tertiary-container font-medium">Bao gồm tum kĩ thuật</span>
+</div>
+<!-- CFA Input -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Diện tích CFA</label>
+<div class="flex items-center bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden">
+<input class="w-full px-space-sm py-2 font-numeric-table text-numeric-table text-on-surface font-semibold text-right focus:outline-none focus:bg-surface-container-low transition-colors" type="text" value="54.200"/>
+<span class="px-space-sm py-2 bg-surface-container font-label-sm text-label-sm text-on-surface-variant">m²</span>
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Hệ số hiệu dụng 79.1%</span>
+</div>
+<!-- Building Grade -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Cấp công trình</label>
+<div class="relative bg-surface-container-lowest rounded-lg shadow-sm">
+<select class="w-full px-space-sm py-2 appearance-none font-body-md text-body-md text-on-surface font-medium pr-8 focus:outline-none focus:bg-surface-container-low transition-colors rounded-lg">
+<option selected="">Cấp 1 - Nhà cao tầng</option>
+<option>Cấp đặc biệt - Siêu cao</option>
+<option>Cấp 2 - Khối trung tầng</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-2.5 text-[18px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Niên hạn SD: &gt;100 năm</span>
+</div>
+<!-- Stories -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Số tầng (Nổi / Ngầm)</label>
+<div class="flex items-center bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden">
+<input class="w-1/2 px-space-sm py-2 font-numeric-table text-numeric-table text-on-surface font-semibold text-center focus:outline-none focus:bg-surface-container-low" type="text" value="32 Nổi"/>
+<span class="text-outline-variant">/</span>
+<input class="w-1/2 px-space-sm py-2 font-numeric-table text-numeric-table text-on-surface font-semibold text-center focus:outline-none focus:bg-surface-container-low" type="text" value="03 Hầm"/>
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Chiều sâu hầm: -11.85m</span>
+</div>
+</div>
+<!-- Foundation & Retention method row -->
+<div class="mt-space-md pt-space-sm bg-surface-container-low/70 rounded-xl p-space-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]">foundation</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Phương án Cọc &amp; Biện pháp Cừ</span>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Cọc khoan nhồi D1200 + Tường vây Barrette (D800 - Kingpost 4 tầng giằng)</span>
+</div>
+</div>
+<span class="px-space-md py-1 rounded-full bg-surface-container-highest text-on-surface font-numeric-table text-numeric-table font-semibold">
+            Đơn giá móng TB: 703.650 VNĐ/m² sàn
+          </span>
+</div>
+</div>
+</div>
+<!-- SECTION B: Indirect Cost & Margin Settings -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">percent</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Section B: Chi phí Gián tiếp</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Tỷ lệ P&amp;M, Margin &amp; Dự phòng rủi ro</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-lg bg-surface-container text-on-surface font-label-sm font-semibold">Tự động</span>
+</div>
+<div class="flex flex-col gap-space-md mt-space-md">
+<!-- Item 1: P&M -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Chi phí Chung &amp; Quản lý (P&amp;M)</span>
+<span class="font-numeric-table text-numeric-table font-bold text-on-surface">6.5%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 65%;"></div>
+</div>
+<div class="flex justify-between font-label-sm text-[10px] text-on-surface-variant">
+<span>Định mức tối thiểu: 5.0%</span>
+<span>Trần tối đa: 8.5%</span>
+</div>
+</div>
+<!-- Item 2: Profit Margin -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lợi nhuận Định mức kỳ vọng (Margin)</span>
+<span class="font-numeric-table text-numeric-table font-bold text-on-surface">5.5%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 55%;"></div>
+</div>
+<div class="flex justify-between font-label-sm text-[10px] text-on-surface-variant">
+<span>Mục tiêu gộp HĐ</span>
+<span>Kế hoạch thu hồi vốn</span>
+</div>
+</div>
+<!-- Item 3: Contingency -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dự phòng Trượt giá &amp; Phát sinh (Contingency)</span>
+<span class="font-numeric-table text-numeric-table font-bold text-on-surface">5.0%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-surface-tint h-full rounded-full" style="width: 50%;"></div>
+</div>
+<div class="flex justify-between font-label-sm text-[10px] text-on-surface-variant">
+<span>Trượt giá vật tư: 3.0%</span>
+<span>Phát sinh khối lượng: 2.0%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Integrated Multiplier Pill -->
+<div class="mt-space-md p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Hệ số gián tiếp tích hợp (K_total)</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Áp dụng tự động vào đơn giá cơ sở</span>
+</div>
+<div class="px-space-md py-1 bg-surface-container-lowest rounded-lg shadow-sm">
+<span class="font-numeric-metric text-headline-md text-on-surface font-bold">1.178</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION C: Detailed Bottom-Up Estimating Table -->
+<section class="px-gutter-desktop">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Toolbar Header -->
+<div class="p-space-md bg-surface-container-lowest flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm flex-wrap">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">table_view</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Section C: Bảng Bóc tách Dự toán Chi tiết (BOQ Matrix)</h2>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm font-semibold">4 Phân đoạn chính</span>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors shadow-sm font-medium" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">database</span>
+<span>+ Thêm từ Ngân hàng Giá</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors shadow-sm font-medium" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">upload_file</span>
+<span>Nhập file BoQ (.xlsx)</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-primary text-on-primary hover:bg-inverse-surface font-label-md text-label-md transition-colors shadow-sm font-semibold" type="button">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">refresh</span>
+<span>Tự động tính toán lại</span>
+</button>
+</div>
+</div>
+<!-- SpreadSheet Data Grid -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider h-10">
+<th class="px-space-md py-2 text-center w-16">Mã</th>
+<th class="px-space-md py-2 w-2/5 min-w-[280px]">Tên Hạng mục Công tác &amp; Mô tả Kỹ thuật</th>
+<th class="px-space-sm py-2 text-center w-20">ĐVT</th>
+<th class="px-space-md py-2 text-right w-28">Khối lượng</th>
+<th class="px-space-md py-2 text-right w-36">Đơn giá Trực tiếp</th>
+<th class="px-space-md py-2 text-right w-44">Thành tiền Trực tiếp</th>
+<th class="px-space-md py-2 text-right w-36">CP Gián tiếp (17.8%)</th>
+<th class="px-space-md py-2 text-right w-44">Tổng thành tiền (VNĐ)</th>
+<th class="px-space-sm py-2 text-center w-12"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40">
+<!-- GROUP 1: PHẦN NGẦM & MÓNG -->
+<tr class="bg-surface-container font-semibold text-on-surface">
+<td class="px-space-md py-2 text-center font-label-sm">CH-01</td>
+<td class="px-space-md py-2 font-headline-md text-body-lg text-primary-container" colspan="4">
+                I. PHẦN NGẦM &amp; MÓNG (Substructure &amp; Basement Works)
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table font-bold">
+                40.916.808.149
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table text-on-surface-variant font-medium">
+                7.283.191.851
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table font-bold text-on-surface bg-surface-container-high/40">
+                48.200.000.000
+              </td>
+<td class="text-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant cursor-pointer">expand_less</span>
+</td>
+</tr>
+<!-- Line 1.1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-space-md py-2.5 text-center font-numeric-table text-body-sm text-on-surface-variant">1.1</td>
+<td class="px-space-md py-2.5">
+<div class="flex flex-col">
+<span class="font-label-lg text-body-md text-on-surface font-medium">Thi công cọc khoan nhồi D1200 cắm vào tầng cuội sỏi</span>
+<span class="font-label-sm text-body-sm text-on-surface-variant">Bao gồm công tác khoan mồi, ống vách thép, vữa bentonite polymer</span>
+</div>
+</td>
+<td class="px-space-sm py-2.5 text-center font-body-sm text-on-surface-variant">md</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">4.820</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">4.250.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-semibold text-on-surface">20.485.000.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table text-on-surface-variant">3.646.330.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-bold text-on-surface">24.131.330.000</td>
+<td class="px-space-sm py-2.5 text-center">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant opacity-0 group-hover:opacity-100 cursor-pointer">more_vert</span>
+</td>
+</tr>
+<!-- Line 1.2 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-space-md py-2.5 text-center font-numeric-table text-body-sm text-on-surface-variant">1.2</td>
+<td class="px-space-md py-2.5">
+<div class="flex flex-col">
+<span class="font-label-lg text-body-md text-on-surface font-medium">Tường vây bê tông cốt thép Barrette dày 800mm</span>
+<span class="font-label-sm text-body-sm text-on-surface-variant">Bê tông C35/45, chống thấm B10, bao gồm ống siêu âm</span>
+</div>
+</td>
+<td class="px-space-sm py-2.5 text-center font-body-sm text-on-surface-variant">m²</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">5.420</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">3.770.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-semibold text-on-surface">20.431.808.149</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table text-on-surface-variant">3.636.861.851</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-bold text-on-surface">24.068.670.000</td>
+<td class="px-space-sm py-2.5 text-center">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant opacity-0 group-hover:opacity-100 cursor-pointer">more_vert</span>
+</td>
+</tr>
+<!-- GROUP 2: PHẦN THÂN KẾT CẤU -->
+<tr class="bg-surface-container font-semibold text-on-surface">
+<td class="px-space-md py-2 text-center font-label-sm">CH-02</td>
+<td class="px-space-md py-2 font-headline-md text-body-lg text-primary-container" colspan="4">
+                II. PHẦN THÂN KẾT CẤU (Superstructure &amp; Reinforced Concrete)
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table font-bold">
+                121.052.631.579
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table text-on-surface-variant font-medium">
+                21.547.368.421
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table font-bold text-on-surface bg-surface-container-high/40">
+                142.600.000.000
+              </td>
+<td class="text-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant cursor-pointer">expand_less</span>
+</td>
+</tr>
+<!-- Line 2.1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-space-md py-2.5 text-center font-numeric-table text-body-sm text-on-surface-variant">2.1</td>
+<td class="px-space-md py-2.5">
+<div class="flex flex-col">
+<span class="font-label-lg text-body-md text-on-surface font-medium">Bê tông thương phẩm cột, vách lõi, dầm sàn (C40/50 &amp; C30/37)</span>
+<span class="font-label-sm text-body-sm text-on-surface-variant">Đổ bằng bơm áp lực cao cần phân phối 36m, phụ gia đông kết nhanh</span>
+</div>
+</td>
+<td class="px-space-sm py-2.5 text-center font-body-sm text-on-surface-variant">m³</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">36.500</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">1.820.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-semibold text-on-surface">66.430.000.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table text-on-surface-variant">11.824.540.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-bold text-on-surface">78.254.540.000</td>
+<td class="px-space-sm py-2.5 text-center">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant opacity-0 group-hover:opacity-100 cursor-pointer">more_vert</span>
+</td>
+</tr>
+<!-- Line 2.2 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-space-md py-2.5 text-center font-numeric-table text-body-sm text-on-surface-variant">2.2</td>
+<td class="px-space-md py-2.5">
+<div class="flex flex-col">
+<span class="font-label-lg text-body-md text-on-surface font-medium">Cốt thép xây dựng CB400V / CB500V các loại mác gia công lắp dựng</span>
+<span class="font-label-sm text-body-sm text-on-surface-variant">Quy chuẩn nối ghép Coupler cơ học mác D&gt;=22mm</span>
+</div>
+</td>
+<td class="px-space-sm py-2.5 text-center font-body-sm text-on-surface-variant">tấn</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">3.120</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">17.507.253</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-semibold text-on-surface">54.622.631.579</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table text-on-surface-variant">9.722.828.421</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-bold text-on-surface">64.345.460.000</td>
+<td class="px-space-sm py-2.5 text-center">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant opacity-0 group-hover:opacity-100 cursor-pointer">more_vert</span>
+</td>
+</tr>
+<!-- GROUP 3: PHẦN HOÀN THIỆN KIẾN TRÚC -->
+<tr class="bg-surface-container font-semibold text-on-surface">
+<td class="px-space-md py-2 text-center font-label-sm">CH-03</td>
+<td class="px-space-md py-2 font-headline-md text-body-lg text-primary-container" colspan="4">
+                III. PHẦN HOÀN THIỆN KIẾN TRÚC (Architectural &amp; Facade Finishing)
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table font-bold">
+                82.173.174.873
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table text-on-surface-variant font-medium">
+                14.626.825.127
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table font-bold text-on-surface bg-surface-container-high/40">
+                96.800.000.000
+              </td>
+<td class="text-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant cursor-pointer">expand_less</span>
+</td>
+</tr>
+<!-- Line 3.1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-space-md py-2.5 text-center font-numeric-table text-body-sm text-on-surface-variant">3.1</td>
+<td class="px-space-md py-2.5">
+<div class="flex flex-col">
+<span class="font-label-lg text-body-md text-on-surface font-medium">Hệ vách kính mặt dựng Unitized Low-E cản nhiệt 2 lớp</span>
+<span class="font-label-sm text-body-sm text-on-surface-variant">Khung nhôm định hình anodized sơn tĩnh điện AkzoNobel</span>
+</div>
+</td>
+<td class="px-space-sm py-2.5 text-center font-body-sm text-on-surface-variant">m²</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">18.500</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">2.850.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-semibold text-on-surface">52.725.000.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table text-on-surface-variant">9.385.050.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-bold text-on-surface">62.110.050.000</td>
+<td class="px-space-sm py-2.5 text-center">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant opacity-0 group-hover:opacity-100 cursor-pointer">more_vert</span>
+</td>
+</tr>
+<!-- Line 3.2 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-space-md py-2.5 text-center font-numeric-table text-body-sm text-on-surface-variant">3.2</td>
+<td class="px-space-md py-2.5">
+<div class="flex flex-col">
+<span class="font-label-lg text-body-md text-on-surface font-medium">Xây trát tường ngăn, ốp lát gạch đá Granite khu vực sảnh chính &amp; căn hộ</span>
+<span class="font-label-sm text-body-sm text-on-surface-variant">Gạch nhẹ AAC, keo dán chuyên dụng Mapei tiêu chuẩn Class C2</span>
+</div>
+</td>
+<td class="px-space-sm py-2.5 text-center font-body-sm text-on-surface-variant">m²</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">42.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">701.147</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-semibold text-on-surface">29.448.174.873</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table text-on-surface-variant">5.241.775.127</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-bold text-on-surface">34.689.950.000</td>
+<td class="px-space-sm py-2.5 text-center">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant opacity-0 group-hover:opacity-100 cursor-pointer">more_vert</span>
+</td>
+</tr>
+<!-- GROUP 4: HỆ THỐNG MEP -->
+<tr class="bg-surface-container font-semibold text-on-surface">
+<td class="px-space-md py-2 text-center font-label-sm">CH-04</td>
+<td class="px-space-md py-2 font-headline-md text-body-lg text-primary-container" colspan="4">
+                IV. HỆ THỐNG CƠ ĐIỆN MEP (Mechanical, Electrical &amp; Plumbing Engineering)
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table font-bold">
+                64.006.791.171
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table text-on-surface-variant font-medium">
+                11.393.208.829
+              </td>
+<td class="px-space-md py-2 text-right font-numeric-table text-numeric-table font-bold text-on-surface bg-surface-container-high/40">
+                75.400.000.000
+              </td>
+<td class="text-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant cursor-pointer">expand_less</span>
+</td>
+</tr>
+<!-- Line 4.1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-space-md py-2.5 text-center font-numeric-table text-body-sm text-on-surface-variant">4.1</td>
+<td class="px-space-md py-2.5">
+<div class="flex flex-col">
+<span class="font-label-lg text-body-md text-on-surface font-medium">Hệ thống Trạm biến áp 3x2500kVA, máy phát dự phòng &amp; Tủ phân phối MSB</span>
+<span class="font-label-sm text-body-sm text-on-surface-variant">Schneider Electric / ABB, hệ thống Busway đồng mạ thiếc</span>
+</div>
+</td>
+<td class="px-space-sm py-2.5 text-center font-body-sm text-on-surface-variant">Hệ</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">1.0</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">38.000.000.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-semibold text-on-surface">38.000.000.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table text-on-surface-variant">6.764.000.000</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-bold text-on-surface">44.764.000.000</td>
+<td class="px-space-sm py-2.5 text-center">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant opacity-0 group-hover:opacity-100 cursor-pointer">more_vert</span>
+</td>
+</tr>
+<!-- Line 4.2 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-space-md py-2.5 text-center font-numeric-table text-body-sm text-on-surface-variant">4.2</td>
+<td class="px-space-md py-2.5">
+<div class="flex flex-col">
+<span class="font-label-lg text-body-md text-on-surface font-medium">Hệ thống Điều hòa thông gió HVAC VRV Daikin &amp; PCCC Sprinkler tự động</span>
+<span class="font-label-sm text-body-sm text-on-surface-variant">Hệ thống tạo áp cầu thang thoát hiểm, màng ngăn cháy ngăn khói</span>
+</div>
+</td>
+<td class="px-space-sm py-2.5 text-center font-body-sm text-on-surface-variant">Hệ</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">1.0</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table">26.006.791.171</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-semibold text-on-surface">26.006.791.171</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table text-on-surface-variant">4.629.208.829</td>
+<td class="px-space-md py-2.5 text-right font-numeric-table text-numeric-table font-bold text-on-surface">30.636.000.000</td>
+<td class="px-space-sm py-2.5 text-center">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant opacity-0 group-hover:opacity-100 cursor-pointer">more_vert</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Quick Add Row Ribbon -->
+<div class="p-space-sm bg-surface-container-low/50 flex items-center justify-between">
+<button class="inline-flex items-center gap-1.5 px-space-md py-1.5 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Chèn dòng công tác rỗng</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hiển thị 8/142 công tác chi tiết</span>
+</div>
+</div>
+</section>
+<!-- Benchmark & Variance Overview Cards -->
+<section class="px-gutter-desktop mt-space-md grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Suất vốn đầu tư (Per GFA)</span>
+<span class="font-numeric-metric text-headline-lg font-bold text-on-surface mt-1">6.554.000 <span class="font-label-md text-label-md font-normal text-on-surface-variant">VNĐ/m²</span></span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_down</span>
+          -2.4% so với định mức phê duyệt
+        </span>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]">square_foot</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Trọng số Kết cấu / MEP</span>
+<span class="font-numeric-metric text-headline-lg font-bold text-on-surface mt-1">31.8% / 16.8%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium mt-1">Đạt chuẩn dự án căn hộ cao cấp Hạng A</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]">pie_chart</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Độ tin cậy giá (Price Confidence)</span>
+<span class="font-numeric-metric text-headline-lg font-bold text-on-tertiary-container mt-1">94.2%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium mt-1">Dựa trên 18 gói thầu DXG tương đồng</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+</div>
+</section>
+<!-- Sticky Executive Cost Summary Footer Bar -->
+<aside class="fixed bottom-0 left-64 right-0 z-40 bg-surface-container-lowest shadow-[0_-4px_16px_rgba(15,23,42,0.08)] px-gutter-desktop py-space-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<!-- Financial Rollup Indicators -->
+<div class="flex items-center gap-space-lg flex-wrap">
+<div class="flex flex-col">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase font-medium">Chi phí Trực tiếp</span>
+<span class="font-numeric-table text-numeric-table font-bold text-on-surface">363.000.000.000 <span class="text-[11px] font-normal text-on-surface-variant">VNĐ</span></span>
+</div>
+<div class="h-8 w-px bg-outline-variant/60 hidden sm:block"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase font-medium">CP Gián tiếp &amp; P&amp;M (12%)</span>
+<span class="font-numeric-table text-numeric-table font-bold text-on-surface">64.614.000.000 <span class="text-[11px] font-normal text-on-surface-variant">VNĐ</span></span>
+</div>
+<div class="h-8 w-px bg-outline-variant/60 hidden sm:block"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase font-medium">Dự phòng phí (5%)</span>
+<span class="font-numeric-table text-numeric-table font-bold text-on-surface">21.380.000.000 <span class="text-[11px] font-normal text-on-surface-variant">VNĐ</span></span>
+</div>
+<div class="h-8 w-px bg-outline-variant/60 hidden lg:block"></div>
+<!-- Prominent Grand Total -->
+<div class="flex flex-col bg-surface-container px-space-md py-1 rounded-xl">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+<span class="font-label-sm text-[11px] text-on-surface uppercase tracking-wider font-bold">TỔNG DỰ TOÁN DUYỆT (Gross)</span>
+</div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-numeric-metric text-headline-lg font-bold text-primary-container">448.994.000.000</span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface-variant">VNĐ</span>
+</div>
+</div>
+</div>
+<!-- Final Approval CTA Actions -->
+<div class="flex items-center gap-space-sm self-end md:self-auto">
+<button class="flex items-center gap-1.5 px-space-md py-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg font-medium transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Lưu Bản nháp v2.4</span>
+</button>
+<button class="flex items-center gap-2 px-space-lg py-2.5 rounded-lg bg-primary hover:bg-inverse-surface text-on-primary font-label-lg text-label-lg font-semibold shadow-md transition-all active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">approval_delegation</span>
+<span>Trình Thẩm định QS</span>
+</button>
+</div>
+</aside>
+</div>
+<script>
+  (function() {
+    // Quick micro-interactions for expanding/collapsing chapters
+    const toggleIcons = document.querySelectorAll('tbody span.material-symbols-outlined');
+    toggleIcons.forEach(icon => {
+      if (icon.textContent.trim() === 'expand_less') {
+        icon.addEventListener('click', function(e) {
+          const row = e.target.closest('tr');
+          let nextRow = row.nextElementSibling;
+          const isCollapsing = icon.textContent === 'expand_less';
+          icon.textContent = isCollapsing ? 'expand_more' : 'expand_less';
+          
+          while (nextRow && !nextRow.classList.contains('bg-surface-container')) {
+            nextRow.style.display = isCollapsing ? 'none' : '';
+            nextRow = nextRow.nextElementSibling;
+          }
+        });
+      }
+    });
+  })();
+</script></main></div></body></html>

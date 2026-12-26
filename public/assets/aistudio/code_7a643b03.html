@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"error":"#ba1a1a","on-secondary":"#ffffff","on-tertiary-fixed-variant":"#005137","inverse-surface":"#213145","surface-container-highest":"#d3e4fe","background":"#f8f9ff","on-tertiary-fixed":"#002114","on-tertiary-container":"#069669","tertiary-fixed-dim":"#68dba9","tertiary-container":"#002114","on-primary":"#ffffff","on-surface-variant":"#45464d","on-secondary-fixed-variant":"#444173","outline":"#76777d","on-primary-fixed":"#131b2e","inverse-primary":"#bec6e0","primary-container":"#131b2e","tertiary-fixed":"#85f8c4","tertiary":"#000000","surface-container-low":"#eff4ff","surface-tint":"#565e74","primary":"#000000","on-secondary-container":"#514f81","surface":"#f8f9ff","surface-dim":"#cbdbf5","on-background":"#0b1c30","inverse-on-surface":"#eaf1ff","on-primary-container":"#7c839b","on-error-container":"#93000a","primary-fixed-dim":"#bec6e0","error-container":"#ffdad6","on-primary-fixed-variant":"#3f465c","on-secondary-fixed":"#181445","outline-variant":"#c6c6cd","on-error":"#ffffff","secondary-container":"#c7c3fe","surface-bright":"#f8f9ff","primary-fixed":"#dae2fd","surface-container-high":"#dce9ff","surface-container-lowest":"#ffffff","secondary-fixed-dim":"#c4c1fb","secondary-fixed":"#e3dfff","on-tertiary":"#ffffff","surface-variant":"#d3e4fe","on-surface":"#0b1c30","surface-container":"#e5eeff","secondary":"#5b598c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","gutter-desktop":"1.5rem","margin":"1rem","space-xl":"2rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter":"1rem","space-md":"1rem","margin-desktop":"2rem"},"fontFamily":{"body-md":["Inter"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-sm":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"numeric-metric":["Inter"],"headline-md":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"numeric-table":["Inter"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"-0.005em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"numeric-metric":["30px",{"lineHeight":"36px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.025em","fontWeight":"700"}],"numeric-table":["13px",{"lineHeight":"18px","letterSpacing":"-0.01em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.15)]"><div class="flex flex-col"><div class="p-space-lg flex flex-col gap-space-xs bg-primary-container"><div class="flex items-center gap-space-sm"><img alt="BLUEMARQ Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAM4P0XcKvBXSVyyKmAba3olK1GSISCFpbcVbLgYIRTuSwRYQmUFC7PnmX81jQnZYE8I9D-0iaGtQpRKjCmKuh6h1SezHvU1UUTWy96aVt23LIwVlRKgJQBxCl-5h2bvc8N3VDetL-7Jgw568VB19cAt_aVRB0lr2-LZB5F7GQiye5lArJmO2_Ijn_nRiIfiXSLrQP__cp_ijIIGzsHDghhFjR5hwVAinAeXwpkHxKj"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-surface-container-lowest font-bold leading-none">BLUEMARQ</span><span class="font-label-sm text-label-sm text-on-primary-container uppercase tracking-wider font-semibold mt-1">Cost &amp; Pricing</span></div></div><div class="mt-space-sm px-space-sm py-0.5 rounded-lg bg-inverse-surface/80 inline-flex items-center"><span class="font-label-sm text-label-sm text-surface-dim font-medium tracking-tight">QS &amp; Cost Intelligence v4.2</span></div></div><nav class="flex flex-col gap-space-xs px-space-sm mt-space-sm" data-active-classes="bg-surface-container-highest text-on-surface font-semibold rounded-lg"><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="trang-chu" href="#"><span class="material-symbols-outlined text-[18px]">dashboard</span><span class="font-label-lg text-label-lg">Trang chủ</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="ngan-hang-gia" href="#"><span class="material-symbols-outlined text-[18px]">database</span><span class="font-label-lg text-label-lg">Ngân hàng Giá</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="phan-mem-du-toan" href="#"><span class="material-symbols-outlined text-[18px]">calculate</span><span class="font-label-lg text-label-lg">Phần mềm Dự toán</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="phan-tich-va-rui-ro" href="#"><span class="material-symbols-outlined text-[18px]">monitoring</span><span class="font-label-lg text-label-lg">Phân tích &amp; Rủi ro</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="trung-tam-dong-bo" href="#"><span class="material-symbols-outlined text-[18px]">sync_alt</span><span class="font-label-lg text-label-lg">Trung tâm Đồng bộ</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-primary-container hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors rounded-lg" data-path="quan-ly-va-cai-dat" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span class="font-label-lg text-label-lg">Quản lý &amp; Cài đặt</span></a></nav></div><div class="p-space-md bg-inverse-surface/40 mx-space-sm mb-space-md rounded-lg"><div class="flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-on-tertiary-container animate-pulse"></span><span class="font-label-sm text-label-sm text-surface-container-highest">Hệ thống DXG: Đã kết nối</span></div><span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">link</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest z-40 shadow-[0_1px_4px_rgba(15,23,42,0.06)] flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md"><span>BLUEMARQ</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-on-surface font-semibold">Dự án Hiện hành</span></div><div class="h-4 w-px bg-outline-variant/60"></div><div class="flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded-lg"><span class="material-symbols-outlined text-[16px] text-secondary">domain</span><span class="font-label-md text-label-md text-on-surface font-medium">Dự án: The Diamond Bay Suites - Giai đoạn 2</span><span class="material-symbols-outlined text-[14px] text-outline">arrow_drop_down</span></div></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs bg-on-surface text-surface-container-lowest hover:bg-inverse-surface px-space-md py-space-xs rounded-lg transition-colors font-label-lg text-label-lg" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>+ Tạo Dự toán Mới</span></button><div class="relative flex items-center justify-center"><button class="p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full ring-2 ring-surface-container-lowest"></span></div><div class="h-8 w-px bg-outline-variant/60"></div><div class="flex items-center gap-space-sm"><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg text-on-surface font-semibold leading-tight">Phạm Văn A</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium leading-tight">Trưởng phòng QS (Chief QS)</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJM3jxmj_OSjS8h3ju2Eze8196dmMnBMNULGJZtPgDmEOlL3ogKoGtF7LWz1ZPgYE4Ux_sND7Hs5h6BtyUomimPWqethGVfxGa40pE89SBx-gSk7HDu1MeN6vVYTin0zGFORmQS0B6jEQOgwoufV-VZ7qyXJv8mFWzBmmG6xsSOVqsAUzi89ZdhTAgix7D2pDwrgB_LNIDn5Xm0-vQxAQQSyVVbUwNU9_6Zv8_bhY"/></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full p-space-lg gap-space-lg">
+<!-- TOP HEADER & COMPARISON SELECTOR WORKSPACE -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md pb-space-xs">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded-lg bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase tracking-wider">Thẩm tra Dự toán Giai đoạn 2</span>
+<span class="text-outline text-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hệ thống Cảnh báo Sớm (EWS v4.2)</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight font-bold">
+        Phân tích Rủi ro Suất đầu tư &amp; Thẩm định Sai lệch Định mức
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Đối chiếu đa chiều giữa đơn giá nội bộ Tập đoàn DXG, định mức BXD 12/2021 và kịch bản stress-test thị trường vật liệu quý II.
+      </p>
+</div>
+<!-- COMPARISON SELECTOR CONTROL -->
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-xs rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-secondary text-[18px]">compare_arrows</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">So sánh phiên bản:</span>
+</div>
+<div class="relative min-w-[280px]">
+<select class="w-full appearance-none bg-surface-container-lowest py-space-xs pl-space-sm pr-8 font-label-md text-label-md text-on-surface font-medium rounded-lg focus:outline-none cursor-pointer">
+<option>Phiên bản Dự toán v2.4 vs Ngân sách Khái toán Ban đầu (Target Budget)</option>
+<option>Phiên bản v2.4 vs Dự toán Phê duyệt v1.8</option>
+<option>Phiên bản v2.4 vs Benchmark Dự án Opal Skyline</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2 top-2 text-[16px] text-outline">expand_more</span>
+</div>
+<button class="p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" title="Cập nhật nguồn định mức" type="button">
+<span class="material-symbols-outlined text-[18px]">cached</span>
+</button>
+</div>
+</div>
+<!-- 3 RISK KPI CARDS (TRAFFIC-LIGHT METRICS) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Card 1: Budget Overrun Alert -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-secondary-container"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Cảnh báo Vượt Khái toán</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Budget Overrun Alert</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          Cảnh báo Vàng
+        </span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-numeric-metric text-numeric-metric text-secondary font-bold tracking-tight">+3.8%</span>
+<span class="font-label-lg text-label-lg text-on-surface-variant font-semibold">(+16.4 Tỷ VNĐ)</span>
+</div>
+<!-- Linear gauge bar -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-outline">
+<span>Ngưỡng an toàn: ≤ 2.5%</span>
+<span class="text-secondary font-semibold">Vượt ngưỡng +1.3%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden flex">
+<div class="h-full bg-on-tertiary-container" style="width: 50%;"></div>
+<div class="h-full bg-secondary" style="width: 26%;"></div>
+<div class="h-full bg-error" style="width: 0%;"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-secondary mt-0.5 shrink-0">info</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">
+<strong>Nguyên nhân chính:</strong> Phát sinh biện pháp thi công tầng hầm và điều chỉnh quy cách kính Facade Low-E theo yêu cầu thiết kế mới.
+        </p>
+</div>
+</div>
+<!-- Card 2: Material Price Volatility -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-error"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Chỉ số Biến động Giá Vật tư</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Material Price Volatility</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+          Trung bình - Cao
+        </span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-numeric-metric text-numeric-metric text-on-surface font-bold tracking-tight">68</span>
+<span class="font-headline-md text-headline-md text-outline font-medium">/ 100</span>
+<span class="ml-2 font-label-sm text-label-sm text-error font-semibold flex items-center">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> +8.4 điểm tháng
+        </span>
+</div>
+<!-- Linear gauge bar -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-outline">
+<span>Chỉ số tổng hợp rủi ro giá</span>
+<span class="text-error font-semibold">Vùng biến động mạnh</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden flex">
+<div class="h-full bg-on-tertiary-container" style="width: 35%;"></div>
+<div class="h-full bg-secondary" style="width: 25%;"></div>
+<div class="h-full bg-error" style="width: 8%;"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-error mt-0.5 shrink-0">warning</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">
+<strong>Cảnh báo thị trường:</strong> Biến động giá thép Pomina tăng <strong>+4.2%</strong> và cáp đồng Cadivi tăng <strong>+5.1%</strong> trong tháng qua.
+        </p>
+</div>
+</div>
+<!-- Card 3: Norm Discrepancy Index -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-secondary"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Chênh lệch Định mức</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Norm Discrepancy Index</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          12 Hạng mục Lệch
+        </span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-numeric-metric text-numeric-metric text-on-surface font-bold tracking-tight">12</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant font-medium">Hạng mục &gt; 8%</span>
+</div>
+<!-- Linear gauge bar -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-outline">
+<span>Tổng số 184 mã hiệu rà soát</span>
+<span class="text-on-tertiary-container font-semibold">Tiềm năng -8.2 Tỷ</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden flex">
+<div class="h-full bg-on-tertiary-container" style="width: 72%;"></div>
+<div class="h-full bg-secondary" style="width: 18%;"></div>
+<div class="h-full bg-error" style="width: 10%;"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container mt-0.5 shrink-0">check_circle</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">
+<strong>Tối ưu tiềm năng:</strong> Có thể cắt giảm <strong>8.2 Tỷ VNĐ</strong> nếu áp dụng định mức ván khuôn nhôm nội bộ DXG cho toàn khối tháp.
+        </p>
+</div>
+</div>
+</div>
+<!-- MASTER COMPARISON TABLE SECTION -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden">
+<!-- Table Header & Action Toolbar -->
+<div class="p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md bg-surface-container-lowest">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">table_chart</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Đối sánh Định mức Nội bộ DXG vs Định mức BXD &amp; Nhà Thầu</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Nguồn chuẩn: Bộ Xây dựng Thông tư 12/2021/TT-BXD đối chiếu Cơ sở dữ liệu Giá thi công Đất Xanh Group 2024.
+        </p>
+</div>
+<!-- Filter Tabs -->
+<div class="flex items-center gap-1 p-1 bg-surface-container rounded-lg shrink-0">
+<button class="filter-tab active px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface font-label-md text-label-md font-semibold shadow-xs" data-filter="all" type="button">
+          Toàn bộ hạng mục (6)
+        </button>
+<button class="filter-tab px-space-sm py-1 rounded text-on-surface-variant hover:text-on-surface font-label-md text-label-md" data-filter="red" type="button">
+          Cảnh báo Đỏ (&gt;10%)
+        </button>
+<button class="filter-tab px-space-sm py-1 rounded text-on-surface-variant hover:text-on-surface font-label-md text-label-md" data-filter="amber" type="button">
+          Cảnh báo Vàng (5-10%)
+        </button>
+<button class="filter-tab px-space-sm py-1 rounded text-on-surface-variant hover:text-on-surface font-label-md text-label-md" data-filter="green" type="button">
+          An toàn (&lt;5%)
+        </button>
+</div>
+</div>
+<!-- Data Table Container -->
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider h-10">
+<th class="py-space-xs px-space-md font-semibold">Mã hiệu</th>
+<th class="py-space-xs px-space-md font-semibold min-w-[220px]">Tên Hạng mục</th>
+<th class="py-space-xs px-space-md font-semibold text-right">Khối lượng TK</th>
+<th class="py-space-xs px-space-md font-semibold text-right">ĐM Nội bộ DXG (VNĐ)</th>
+<th class="py-space-xs px-space-md font-semibold text-right">ĐM Nhà nước BXD (VNĐ)</th>
+<th class="py-space-xs px-space-md font-semibold text-right">Lệch KL (%)</th>
+<th class="py-space-xs px-space-md font-semibold text-right">Lệch Đơn giá (%)</th>
+<th class="py-space-xs px-space-md font-semibold text-center">Đánh giá &amp; Rủi ro</th>
+<th class="py-space-xs px-space-md font-semibold min-w-[200px]">Hành động kiến nghị</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface font-body-md text-body-md" id="comparison-rows">
+<!-- Row 1: Bê tông cột vách (Green) -->
+<tr class="norm-row hover:bg-surface-container-low/60 transition-colors h-14 bg-surface-container-lowest" data-status="green">
+<td class="px-space-md font-numeric-table text-numeric-table font-semibold text-outline">AF.11210</td>
+<td class="px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Bê tông cột vách tầng điển hình</span>
+<span class="font-body-sm text-body-sm text-outline">Mác 350, R28, độ sụt 14±2cm, trạm bơm nội bộ</span>
+</div>
+</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table">4.850 m³</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-on-surface">1.720.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-on-surface-variant">1.910.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-on-surface-variant">+0.4%</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-on-tertiary-container">-9.9%</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-tertiary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+                Tiết kiệm tốt
+              </span>
+</td>
+<td class="px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface">Khóa đơn giá cung ứng trạm bê tông DXG Cons; duy trì cấp phối phụ gia R3.</span>
+</td>
+</tr>
+<!-- Row 2: Cốt thép móng dầm đài móng (Amber) -->
+<tr class="norm-row hover:bg-surface-container-low/60 transition-colors h-14 bg-surface-container-low/30" data-status="amber">
+<td class="px-space-md font-numeric-table text-numeric-table font-semibold text-outline">AF.22340</td>
+<td class="px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Cốt thép móng dầm đài móng</span>
+<span class="font-body-sm text-body-sm text-outline">Thép CB400-V đường kính D18-D32</span>
+</div>
+</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table">1.120 tấn</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-secondary">20.800.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-on-surface-variant">19.400.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-secondary">+2.1%</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-secondary">+7.2%</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                Kiểm tra hao hụt nối buộc
+              </span>
+</td>
+<td class="px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface">Rà soát lại tỷ lệ hao hụt từ 3.2% xuống 2.5%; áp dụng nối ren Coupler cho thanh &gt;D25.</span>
+</td>
+</tr>
+<!-- Row 3: Ván khuôn nhôm hợp kim hệ Alform (Green) -->
+<tr class="norm-row hover:bg-surface-container-low/60 transition-colors h-14 bg-surface-container-lowest" data-status="green">
+<td class="px-space-md font-numeric-table text-numeric-table font-semibold text-outline">AF.31405</td>
+<td class="px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Ván khuôn nhôm hợp kim hệ Alform</span>
+<span class="font-body-sm text-body-sm text-outline">Hệ ván khuôn tấm lớn luân chuyển 28 lần</span>
+</div>
+</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table">32.400 m²</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-on-surface">310.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-on-surface-variant">420.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-on-surface-variant">-1.2%</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-on-tertiary-container">-26.2%</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-tertiary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+                Ưu thế công nghệ DXG
+              </span>
+</td>
+<td class="px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface">Chuẩn hóa hệ module toàn khối tháp, tận dụng kho thiết bị luân chuyển nội bộ.</span>
+</td>
+</tr>
+<!-- Row 4: Ép cọc bê tông cốt thép D400 (Red) -->
+<tr class="norm-row hover:bg-surface-container-low/60 transition-colors h-14 bg-error-container/20" data-status="red">
+<td class="px-space-md font-numeric-table text-numeric-table font-semibold text-outline">AC.11120</td>
+<td class="px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Ép cọc bê tông cốt thép D400</span>
+<span class="font-body-sm text-body-sm text-outline">Chiều sâu ép &gt;32m, tải trọng ép 180T</span>
+</div>
+</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table">18.600 m</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-error">285.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-on-surface-variant">255.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-error">+4.8%</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-error">+11.8%</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                Rủi ro địa chất &amp; máy ép
+              </span>
+</td>
+<td class="px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface">Khảo sát địa tầng lớp cát mịn; kiểm tra công suất robot ép tự hành tránh tính đội đơn giá ca máy.</span>
+</td>
+</tr>
+<!-- Row 5: Cửa đi nhôm kính xingfa nhập khẩu (Red) -->
+<tr class="norm-row hover:bg-surface-container-low/60 transition-colors h-14 bg-error-container/20" data-status="red">
+<td class="px-space-md font-numeric-table text-numeric-table font-semibold text-outline">AK.45110</td>
+<td class="px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Cửa đi nhôm kính xingfa nhập khẩu</span>
+<span class="font-body-sm text-body-sm text-outline">Kính dán an toàn Low-E 10.38mm, phụ kiện Kinlong</span>
+</div>
+</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table">4.200 m²</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-error">2.450.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-on-surface-variant">2.200.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-outline">+0.0%</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-error">+11.4%</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                Cần đàm phán lại NCC
+              </span>
+</td>
+<td class="px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface">Mời thầu 3 nhà cung ứng trực tiếp cấp 1; đề xuất dùng kính Viglacera tráng phủ thay kính nhập khẩu.</span>
+</td>
+</tr>
+<!-- Row 6: Sơn bả dặm vá hoàn thiện (Green) -->
+<tr class="norm-row hover:bg-surface-container-low/60 transition-colors h-14 bg-surface-container-lowest" data-status="green">
+<td class="px-space-md font-numeric-table text-numeric-table font-semibold text-outline">AK.61200</td>
+<td class="px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Sơn bả dặm vá hoàn thiện</span>
+<span class="font-body-sm text-body-sm text-outline">1 lót 2 phủ ngoại thất Dulux Weathershield</span>
+</div>
+</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table">48.000 m²</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-on-surface">115.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-on-surface-variant">112.000</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table text-outline">+0.2%</td>
+<td class="px-space-md text-right font-numeric-table text-numeric-table font-bold text-on-tertiary-container">+2.7%</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-tertiary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+                Chấp nhận được
+              </span>
+</td>
+<td class="px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface">Áp dụng đơn giá khung gói thầu thợ hoàn thiện khu vực phía Nam.</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Bottom Meta -->
+<div class="px-space-lg py-space-md bg-surface-container-low/50 flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-space-md">
+<span>Hiển thị 6 / 184 mã hiệu phân tích chuyên sâu</span>
+<span class="text-outline">•</span>
+<span class="text-error font-semibold">2 mã rủi ro cao cần phê duyệt riêng</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface font-semibold hover:bg-surface-container transition-colors shadow-xs" type="button">Xem toàn bộ 184 mã định mức</button>
+</div>
+</div>
+</div>
+<!-- FINANCIAL SENSITIVITY & STRESS-TEST SCENARIOS -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Sensitivity Matrix Cards -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">tune</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">Kịch bản Stress-test Rủi ro Tài chính (Financial Sensitivity)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mô phỏng sức chịu tải của quỹ dự phòng rủi ro dự án (Hạn mức contingency: 25.0 Tỷ VNĐ)</p>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Monte Carlo v3.1</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md pt-space-xs">
+<!-- Kịch bản Cơ sở -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Kịch bản Cơ sở</span>
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">flag</span>
+</div>
+<div class="flex flex-col">
+<span class="font-numeric-metric text-numeric-metric text-on-surface font-bold">448.9</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Tỷ VNĐ (Mốc chuẩn 0%)</span>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-tertiary-container font-medium">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+            Đúng ngân sách mục tiêu
+          </div>
+</div>
+<!-- Kịch bản Thép tăng 10% -->
+<div class="bg-surface-container p-space-md rounded-xl flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase">Thép thị trường +10%</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">trending_up</span>
+</div>
+<div class="flex flex-col">
+<span class="font-numeric-metric text-numeric-metric text-on-surface font-bold">+14.2</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Tỷ VNĐ phát sinh</span>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">check</span>
+            Dự phòng đủ bù (còn dư 10.8 Tỷ)
+          </div>
+</div>
+<!-- Kịch bản Tiến độ chậm 3 tháng -->
+<div class="bg-surface-container-high p-space-md rounded-xl flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-error font-semibold uppercase">Tiến độ chậm 3 tháng</span>
+<span class="material-symbols-outlined text-[16px] text-error">alarm_on</span>
+</div>
+<div class="flex flex-col">
+<span class="font-numeric-metric text-numeric-metric text-error font-bold">+8.5</span>
+<span class="font-label-sm text-label-sm text-error font-semibold">Tỷ VNĐ (Lãi vay &amp; P&amp;M)</span>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-error font-semibold">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+            Ăn mòn 34% quỹ dự phòng
+          </div>
+</div>
+</div>
+<!-- Stress bar comparison visual -->
+<div class="flex flex-col gap-2 pt-space-xs">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Khả năng hấp thụ rủi ro tổng hợp (Thép tăng + Tiến độ chậm = +22.7 Tỷ):</span>
+<span class="font-semibold text-on-surface">Đạt 90.8% trần Dự phòng Contingency</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden flex">
+<div class="h-full bg-secondary" style="width: 56.8%;" title="Thép +14.2 Tỷ"></div>
+<div class="h-full bg-error" style="width: 34.0%;" title="Lãi vay chậm tiến độ +8.5 Tỷ"></div>
+<div class="h-full bg-surface-container-highest" style="width: 9.2%;" title="Biên độ còn lại 2.3 Tỷ"></div>
+</div>
+<div class="flex justify-between text-outline font-label-sm text-label-sm">
+<span>0 Tỷ</span>
+<span class="text-error font-medium">Trần dự phòng: 25.0 Tỷ VNĐ</span>
+</div>
+</div>
+</div>
+<!-- Executive Sign-off & Export Card -->
+<div class="lg:col-span-4 bg-primary-container text-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[24px]">verified_user</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-dim font-bold">Thẩm Quyền Phê Duyệt</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h4 class="font-headline-md text-headline-md text-surface-container-lowest font-bold leading-tight">
+            Kết luận Đánh giá Rủi ro Ngân sách
+          </h4>
+<p class="font-body-sm text-body-sm text-surface-dim">
+            Dự toán v2.4 vượt mốc mục tiêu nhưng nằm trong vùng kiểm soát được nếu kích hoạt điều khoản đàm phán hợp đồng thầu phụ nhôm kính &amp; thép.
+          </p>
+</div>
+<div class="flex flex-col gap-space-xs bg-inverse-surface/60 p-space-md rounded-lg">
+<div class="flex justify-between text-label-sm font-label-sm">
+<span class="text-surface-dim">Chỉ số rủi ro tổng hợp:</span>
+<span class="text-secondary-fixed font-bold">68 / 100 (Khá an toàn)</span>
+</div>
+<div class="flex justify-between text-label-sm font-label-sm">
+<span class="text-surface-dim">Kiến nghị phân bổ thêm:</span>
+<span class="text-surface-container-lowest font-bold">0 VNĐ (Sử dụng Contingency)</span>
+</div>
+<div class="flex justify-between text-label-sm font-label-sm">
+<span class="text-surface-dim">Ký duyệt trưởng ban QS:</span>
+<span class="text-tertiary-fixed font-semibold">Phạm Văn A (Đã ký số)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<button class="w-full flex items-center justify-center gap-space-xs bg-surface-container-lowest text-on-surface hover:bg-surface-bright py-space-sm px-space-md rounded-lg font-label-lg text-label-lg font-bold shadow-md transition-all active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Xuất báo cáo Thẩm tra Rủi ro sang HĐQT</span>
+</button>
+<button class="w-full flex items-center justify-center gap-space-xs bg-inverse-surface/50 text-surface-dim hover:text-surface-container-lowest py-space-xs px-space-sm rounded-lg font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Tải file Excel Đối sánh Định mức (.xlsx)</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Filter tabs for Master Comparison Table
+  document.querySelectorAll('.filter-tab').forEach(button => {
+    button.addEventListener('click', () => {
+      // Toggle button styles
+      document.querySelectorAll('.filter-tab').forEach(b => {
+        b.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'font-semibold', 'shadow-xs');
+        b.classList.add('text-on-surface-variant');
+      });
+      button.classList.remove('text-on-surface-variant');
+      button.classList.add('bg-surface-container-lowest', 'text-on-surface', 'font-semibold', 'shadow-xs');
+
+      const filter = button.getAttribute('data-filter');
+      const rows = document.querySelectorAll('#comparison-rows .norm-row');
+
+      rows.forEach(row => {
+        const rowStatus = row.getAttribute('data-status');
+        if (filter === 'all' || rowStatus === filter) {
+          row.style.display = '';
+        } else {
+          row.style.display = 'none';
+        }
+      });
+    });
+  });
+</script></main></div></body></html>

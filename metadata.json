@@ -1,0 +1,6 @@
+{
+  "name": "BLUEMARQ - Hệ Thống Quản Lý Chi Phí & Ngân Hàng Giá Xây Dựng",
+  "description": "Enterprise QS & Cost Intelligence platform for construction cost estimation, unit rate database, risk analysis, and ERP sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
