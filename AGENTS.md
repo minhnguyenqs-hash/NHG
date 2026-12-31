@@ -8,7 +8,9 @@ description: Persistent project context, architecture, design standards, and env
 
 ## 1. Environment & Local Run (No Company IT Admin Required)
 - **OS:** Windows (corporate laptop — never run UAC Admin installers).
-- **Portable Node.js:** `C:\Users\minhnt\AppData\Local\bluemarq-node\node-v22.24.0-win-x64` (Node v22.24.0 LTS + npm 10.9.9, added to User `PATH`).
+- **Portable Node.js & Vercel CLI:** `C:\Users\minhnt\AppData\Local\bluemarq-node\node-v22.24.0-win-x64` (Node v22.24.0 LTS + npm 10.9.9 + Vercel CLI 69.10.0 `vercel.cmd`, added to User `PATH`).
+- **Git Executable (via GitHub Desktop):** `C:\Users\minhnt\AppData\Local\GitHubDesktop\app-4.0.1\resources\app\git\cmd\git.exe`.
+- **GitHub Repository:** `https://github.com/minhnguyenqs-hash/NHG.git` (branch `main`, initial commit `504f142`).
 - **PowerShell Tip:** Always call `npm.cmd` (not `npm`) in PowerShell because `npm.ps1` is blocked by Windows ExecutionPolicy.
 - **Quick Start:** Double-click `start-local.cmd` or run:
   ```powershell
@@ -49,7 +51,7 @@ description: Persistent project context, architecture, design standards, and env
 - `src/lib/utils.ts` — `cn(...)` (`clsx` + `tailwind-merge`), VND & date formatters.
 - `src/lib/excel.ts` — Full **SheetJS (`xlsx`)** import/export engine.
 - `api/sync-blob.ts` — Vercel Node Serverless API using `@vercel/blob` (`mode: 'private'` / `access: 'private'`, `bodyParser: false`) for Power Automate binary `.xlsx` or JSON ingestion (`POST`) and private blob listing (`GET`).
-- `vercel.json` & `.env.example` — Production Vercel deployment routing, function limits (`maxDuration: 30`), security headers, and `BLOB_READ_WRITE_TOKEN` / `WEBHOOK_SECRET` templates.
+- `vercel.json`, `.vercelignore` & `.env.example` — Production Vercel deployment routing (`installCommand: "npm install"`, `maxDuration: 30`, `memory: 512`), security headers, clean ignore list (stale `bun.lock` removed), and `BLOB_READ_WRITE_TOKEN` / `WEBHOOK_SECRET` templates.
 
 ### Feature Matrix
 1. **Trang chủ (`src/components/views/DashboardView.tsx`):**
@@ -75,10 +77,13 @@ description: Persistent project context, architecture, design standards, and env
      - Locked sample: `hong.pricing` / `BMQ@HongLock99`
    - 1-click Lock/Unlock button, password reveal toggle (`Eye`/`EyeOff`), Add/Delete user, **Khôi phục Hệ thống** (System Restore), plus Regional Indices / Scale Factors / Escalation settings.
 
-## 4. Current Status & Suggested Next Steps
-- **Completed as of 22/12/2026:** All 6 core views, 3-role RBAC, SheetJS import/export, inline BOQ editing, Recharts 6-month material price history chart, Vercel deployment config (`vercel.json` + `.env.example`), and Power Automate guide.
-- **Build Verification:** `tsc --noEmit` = 0 errors; `vite build` = exit code 0.
-- **Potential Next Enhancements:**
+## 4. Current Status & Checkpoint (Updated 26/12/2026)
+- **Completed:** All 6 core views, 3-role RBAC, SheetJS import/export, inline BOQ editing, Recharts 6-month material price history chart, Vercel deployment config (`vercel.json`, `.vercelignore`, `.env.example`, stale `bun.lock` removed), Vercel CLI `69.10.0` installed (portable, currently logged out), and Power Automate guide.
+- **Build Verification:** `tsc --noEmit` = 0 errors; `npm.cmd run build` (`vite build`) = exit code 0 (`dist/` verified).
+- **Pending Checkpoint (Ready to Resume Next Session):**
+  - Uncommitted Git changes on `main`: `D bun.lock`, `M vercel.json`, `?? .vercelignore`, `M AGENTS.md`.
+  - **Next Immediate Step:** Commit & push these Vercel prep files to `https://github.com/minhnguyenqs-hash/NHG.git`, then import `minhnguyenqs-hash/NHG` on Vercel (or run `vercel.cmd login` && `vercel.cmd --prod`), create a Private Vercel Blob Store (`BLOB_READ_WRITE_TOKEN`), and configure `WEBHOOK_SECRET`.
+- **Future Product Enhancements:**
   1. Multi-project switcher in Header (persist separate BOQ & cost benchmarks per project).
   2. Print-optimized Executive PDF layout (`@media print` styles) for Board reports.
-  3. Live Vercel deployment & Power Automate end-to-end integration test.
+  3. End-to-end Power Automate HTTP Flow test against live `/api/sync-blob`.

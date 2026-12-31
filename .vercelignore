@@ -1,0 +1,9 @@
+node_modules
+dist
+start-local.cmd
+AGENTS.md
+*.log
+.env
+.env.local
+.env.*.local
+public/assets/aistudio
